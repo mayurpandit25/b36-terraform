@@ -3,5 +3,5 @@ resource "random_id" "random_id" {
 }
 
 resource "aws_s3_bucket" "bucket" {
-    bucket = "demo-bucket-${{terraform.workspace}}-${{random_id.random_id.hex}}" 
+    bucket = "demo-bucket-${terraform.workspace}-${random_id.random_id.hex}" 
 }
